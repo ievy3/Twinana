@@ -1,0 +1,213 @@
+# Twinana's text: the English line, a tab, the translation. {1}, {2} and the buttons' names stay (tools/check-lang.py)
+#: language = Русский
+#: decimal = ,
+All	Все
+Korean	Корейский
+Japanese	Японский
+English	Английский
+Chinese	Китайский
+Spanish	Испанский
+French	Французский
+German	Немецкий
+Russian	Русский
+Portuguese	Португальский
+Italian	Итальянский
+Finnish	Финский
+Auto	Авто
+Sound only	Только звук
+1 viewer	Зрителей: 1
+{1} viewers	Зрителей: {1}
+This channel is offline	Канал не в сети
+This stream is restricted here	Эта трансляция здесь недоступна
+Twitch refused this request	Twitch отклонил запрос
+No internet connection	Нет подключения к интернету
+Couldn't load	Ошибка загрузки
+The same message was just sent	Такое сообщение только что отправлено
+Slow mode: wait a moment	Медленный режим: подождите
+Too fast: wait a moment	Слишком быстро: подождите
+Followers only	Только для фолловеров
+Subscribers only	Только для подписчиков
+Emotes only	Только смайлики
+Only messages nobody sent yet	Только уникальные сообщения
+Needs a verified phone number	Нужен подтверждённый номер телефона
+Needs a verified account	Нужен подтверждённый аккаунт
+You're banned here	Вы забанены в этом чате
+You're timed out here	У вас тайм-аут в этом чате
+Held for review	Ожидает проверки
+Signed out	Выход выполнен
+Not sent	Не отправлено
+{1} min	{1} мин
+Off	Выкл
+Sleep timer: stopping in a minute	Таймер сна: остановка через минуту
+{1} is live  ·  tap to watch	{1} в эфире  ·  коснитесь для просмотра
+{1} and {2} more are live  ·  tap to see	{1} и ещё {2} в эфире  ·  коснитесь, чтобы увидеть
+Added to favorites	Добавлено в избранное
+Removed from favorites	Удалено из избранного
+Signed in as {1}	Вы вошли как {1}
+Signed out by Twitch: sign in again in Settings	Twitch завершил сеанс: войдите снова в настройках
+Sign in (Settings) to chat	Войдите (Настройки), чтобы писать
+Chat is read only	Чат только для чтения
+Stream language: {1}	Язык трансляций: {1}
+Watch history cleared	История просмотров очищена
+Sleep {1}m	Сон {1} мин
+Offline	Не в сети
+LIVE	В ЭФИРЕ
+Twitch on two screens	Twitch на двух экранах
+Unofficial, not made by Twitch · v{1}	Неофициальное приложение, не от Twitch · v{1}
+L close the keyboard, then A: back to the live stream	L закрыть клавиатуру, затем A: вернуться к эфиру
+A: back to the live stream	A: вернуться к эфиру
+Stopped by the sleep timer	Остановлено по таймеру сна
+Paused	Пауза
+L close the keyboard, then A try again	L закрыть клавиатуру, затем A повторить
+A try again · B back	A повторить · B назад
+The stream has ended	Трансляция завершена
+L close the keyboard, then A check again	L закрыть клавиатуру, затем A проверить снова
+A check again · B back	A проверить снова · B назад
+Connecting	Подключение
+Buffering	Буферизация
+Ad	Реклама
+Too slow, try a lower quality	Слишком медленно, снизьте качество
+Loading	Загрузка
+Tap to try again	Коснитесь для повтора
+Press A or tap to try again	Нажмите A или коснитесь для повтора
+Scan this with your phone to sign in	Отсканируйте телефоном, чтобы войти
+Check what the app may do on Twitch's page, and allow it	Проверьте права приложения на странице Twitch и разрешите доступ
+Twitch account	Аккаунт Twitch
+Followed channels, full search and chatting are on	Доступны отслеживаемые каналы, полный поиск и чат
+X  Sign out	X  Выйти
+Signing out also deletes the sign-in kept on this handheld	При выходе данные входа, сохранённые на консоли, удаляются
+X sign out   B back	X выйти   B назад
+This build has no Client ID yet	В этой сборке ещё нет Client ID
+Register an app at dev.twitch.tv/console, and put its	Зарегистрируйте приложение на dev.twitch.tv/console и запишите его
+Client ID in home/.config/twinana/client_id.txt	Client ID в home/.config/twinana/client_id.txt
+B back	B назад
+1. Scan the code above, or open this address	1. Отсканируйте код выше или откройте этот адрес
+2. Check or enter this code	2. Сверьте или введите этот код
+Waiting for you	Ожидание входа
+The code works for {1} more min	Код действует ещё {1} мин
+Your password is never entered here	Пароль здесь никогда не запрашивается
+Getting a code	Получение кода
+The code has expired	Срок действия кода истёк
+The Client ID is wrong	Неверный Client ID
+Not signed in	Вход не выполнен
+A  Get a new code	A  Получить новый код
+A new code   B back	A новый код   B назад
+Sign in	Войти
+Language	Язык
+System ({1})	Системный ({1})
+Quality	Качество
+Stream language	Язык трансляций
+Chat text size	Размер текста чата
+Emotes in chat	Смайлики в чате
+On	Вкл
+Picture	Изображение
+Fill the screen	Заполнить экран
+Whole picture	Целиком
+Colors	Тема
+Light	Светлая
+Dark	Тёмная
+Say when a favorite goes live	Уведомлять об эфирах избранных каналов
+Sleep timer	Таймер сна
+Auto goes up to 480p on the RG DS, 720p30 on the RG DS Plus.	Авто: до 480p на RG DS, до 720p30 на RG DS Plus.
+Live	В эфире
+Browse	Просмотр
+Following	Отслеживаемое
+Favorites	Избранное
+Search	Поиск
+Settings	Настройки
+Nobody is live in this language	На этом языке сейчас нет трансляций
+A watch   X favorite   Y language: {1}   L/R tabs   Start refresh	A смотреть   X избранное   Y язык: {1}   L/R вкладки   Start обновить
+Nobody you follow is live	Отслеживаемые каналы не в эфире
+Add channels with X in any list	Добавляйте каналы кнопкой X в списках
+A watch   X favorite   L/R tabs   Start refresh	A смотреть   X избранное   L/R вкладки   Start обновить
+A watch   X remove   L/R tabs   Start refresh	A смотреть   X убрать   L/R вкладки   Start обновить
+A open   L/R tabs   Start refresh	A открыть   L/R вкладки   Start обновить
+A watch   X favorite   Y language: {1}   B back	A смотреть   X избранное   Y язык: {1}   B назад
+Nothing found	Ничего не найдено
+Recently watched	Недавно просмотренные
+The start of a channel's or category's name will do.	Достаточно ввести начало названия канала или категории.
+Type a channel's exact id to find it.	Введите точный логин канала, чтобы его найти.
+A category's name works too: minecraft	Название категории тоже подойдёт: minecraft
+Channel or category	Канал или категория
+Exact channel id, or a category	Точный логин канала или категория
+A choose   B back	A выбрать   B назад
+A type   B delete   X language   Y first word   Start search   L/R tabs	A ввести   B удалить   X язык   Y первое слово   Start поиск   L/R вкладки
+A type   B to the list   X language   Y shift   Start search   L/R tabs	A ввести   B к списку   X язык   Y Shift   Start поиск   L/R вкладки
+A type   B delete   X language   Y shift   Start search   L/R tabs	A ввести   B удалить   X язык   Y Shift   Start поиск   L/R вкладки
+A watch   X favorite   Y clear this list   B type   L/R tabs	A смотреть   X избранное   Y очистить список   B ввод   L/R вкладки
+A watch   X favorite   B type again   L/R tabs	A смотреть   X избранное   B изменить запрос   L/R вкладки
+Up/Down choose   Left/Right change   L/R tabs   F+Start quit	Вверх/Вниз выбрать   Влево/Вправо изменить   L/R вкладки   F+Start выход
+Waiting for chat	Ожидание чата
+Connecting to chat	Подключение к чату
+Newest ▼	К новым ▼
+L Close	L Закрыть
+Sending	Отправка
+Say something as {1}	Написать от имени {1}
+Send	Отправить
+A Play	A Смотреть
+A Pause	A Пауза
+Start Chat	Start Чат
+B Back	B Назад
+may stutter	возможны рывки
+[host]	[стример]
+[mod]	[мод]
+(deleted)	(удалено)
+{1}m	{1} мин
+{1}h {2}m	{1} ч {2} мин
+Twitch's only	Только от Twitch
+Top brightness	Яркость верхнего экрана
+Bottom brightness	Яркость нижнего экрана
+F+volume changes both screens at any time.	F+громкость в любой момент меняет оба экрана.
+Menu sounds	Звуки меню
+Button guide	Назначение кнопок
+About and updates	О приложении и обновлениях
+{1} is out	Вышла {1}
+Restart to update	Перезапустите для обновления
+Twinana {1} is out  ·  tap to see	Вышла Twinana {1}  ·  коснитесь для просмотра
+The update is ready: restart in Settings	Обновление готово: перезапустите в настройках
+The update couldn't be downloaded	Не удалось скачать обновление
+Made by {1}	Автор: {1}
+New versions come from where this one was installed	Новые версии — там, откуда установлена эта
+Looking	Проверка
+This is the newest	Это последняя версия
+Nothing released yet	Пока ничего не выпущено
+Download {1}	Скачать {1}
+{1} MB. Settings and favorites stay as they are.	{1} МБ. Настройки и избранное сохранятся.
+Downloading	Скачивание
+Restart now	Перезапустить
+The update is ready, and is installed at the next start.	Обновление готово и применится при следующем запуске.
+Try again	Повторить
+There isn't enough space on the card	На карте не хватает места
+The download was damaged. Nothing was changed.	Файл скачался с ошибкой. Ничего не изменено.
+Look for a new version	Проверить обновления
+Update	Обновление
+Look for updates at the start	Проверять обновления при запуске
+Made with	Создано с помощью
+Emotes	Смайлики
+The licenses are in {1}	Лицензии: {1}
+In the lists	В списках
+While watching	Во время просмотра
+Move	Перемещение
+Watch or open	Смотреть или открыть
+Back	Назад
+Add to the favorites, or remove	Добавить в избранное или удалить
+The streams' language	Язык трансляций
+The tab before or after	Предыдущая или следующая вкладка
+Look again, or search	Обновить или искать
+Bottom screen off, any button lights it	Выключить нижний экран, любая кнопка включит
+Quit	Выход
+Pause, or back to the live stream	Пауза или возврат к эфиру
+Back to the lists	Назад к спискам
+Quality and sleep timer	Качество и таймер сна
+The stream before or after	Предыдущая или следующая трансляция
+Scroll the chat	Прокрутка чата
+Smaller or larger chat text	Уменьшить или увеличить текст чата
+Fill the screen, or the whole picture	Заполнить экран или показать целиком
+Write in chat, signed in	Писать в чат после входа
+Shift	Shift
+del	del
+space	пробел
+🌐 Language	🌐 Язык
+Reclaim menu memory	Освобождать память меню
+Takes back memory the home menu has finished with.	Возвращает память, которая больше не нужна главному меню.
+Not used on this handheld or this BananaOS.	Не действует на этой консоли или в этой BananaOS.

@@ -1,0 +1,213 @@
+# Twinana's text: the English line, a tab, the translation. {1}, {2} and the buttons' names stay (tools/check-lang.py)
+#: language = 한국어
+#: ten thousands = 만
+All	전체
+Korean	한국어
+Japanese	일본어
+English	영어
+Chinese	중국어
+Spanish	스페인어
+French	프랑스어
+German	독일어
+Russian	러시아어
+Portuguese	포르투갈어
+Italian	이탈리아어
+Finnish	핀란드어
+Auto	자동
+Sound only	오디오 전용
+1 viewer	시청자 1명
+{1} viewers	시청자 {1}명
+This channel is offline	이 채널은 오프라인이에요
+This stream is restricted here	여기서는 볼 수 없는 방송이에요
+Twitch refused this request	Twitch가 요청을 거부했어요
+No internet connection	인터넷에 연결되어 있지 않아요
+Couldn't load	불러오지 못했어요
+The same message was just sent	방금 같은 메시지를 보냈어요
+Slow mode: wait a moment	저속 모드예요. 잠시 기다려 주세요
+Too fast: wait a moment	너무 빨라요. 잠시 기다려 주세요
+Followers only	팔로워만 채팅할 수 있어요
+Subscribers only	구독자만 채팅할 수 있어요
+Emotes only	이모티콘만 보낼 수 있어요
+Only messages nobody sent yet	이미 올라온 메시지는 보낼 수 없어요
+Needs a verified phone number	전화번호 인증이 필요해요
+Needs a verified account	계정 인증이 필요해요
+You're banned here	이 채널에서 차단됐어요
+You're timed out here	이 채널에서 임시 차단됐어요
+Held for review	메시지를 검토 중이에요
+Signed out	로그아웃됐어요
+Not sent	보내지 못했어요
+{1} min	{1}분
+Off	끔
+Sleep timer: stopping in a minute	취침 타이머: 1분 뒤에 멈춰요
+{1} is live  ·  tap to watch	{1} 님이 방송 중  ·  터치해서 보기
+{1} and {2} more are live  ·  tap to see	{1} 님 외 {2}명이 방송 중  ·  터치해서 보기
+Added to favorites	즐겨찾기에 추가했어요
+Removed from favorites	즐겨찾기에서 삭제했어요
+Signed in as {1}	{1} 계정으로 로그인했어요
+Signed out by Twitch: sign in again in Settings	Twitch에서 로그아웃됐어요. 설정에서 다시 로그인해 주세요
+Sign in (Settings) to chat	채팅하려면 설정에서 로그인하세요
+Chat is read only	읽기 전용 채팅이에요
+Stream language: {1}	방송 언어: {1}
+Watch history cleared	시청 기록을 지웠어요
+Sleep {1}m	취침 {1}분
+Offline	오프라인
+LIVE	생방송
+Twitch on two screens	두 화면으로 보는 Twitch
+Unofficial, not made by Twitch · v{1}	Twitch가 만들지 않은 비공식 앱 · v{1}
+L close the keyboard, then A: back to the live stream	L 버튼으로 키보드를 닫은 뒤 A: 생방송으로 돌아가기
+A: back to the live stream	A: 생방송으로 돌아가기
+Stopped by the sleep timer	취침 타이머로 멈췄어요
+Paused	일시정지
+L close the keyboard, then A try again	L 버튼으로 키보드를 닫은 뒤 A 다시 시도
+A try again · B back	A 다시 시도 · B 뒤로
+The stream has ended	방송이 끝났어요
+L close the keyboard, then A check again	L 버튼으로 키보드를 닫은 뒤 A 다시 확인
+A check again · B back	A 다시 확인 · B 뒤로
+Connecting	연결 중
+Buffering	버퍼링 중
+Ad	광고
+Too slow, try a lower quality	너무 느려요. 화질을 낮춰 보세요
+Loading	불러오는 중
+Tap to try again	터치해서 다시 시도
+Press A or tap to try again	A 버튼이나 터치로 다시 시도
+Scan this with your phone to sign in	휴대폰으로 스캔해서 로그인하세요
+Check what the app may do on Twitch's page, and allow it	Twitch 페이지에서 앱 권한을 확인하고 허용해 주세요
+Twitch account	Twitch 계정
+Followed channels, full search and chatting are on	팔로우한 채널, 전체 검색, 채팅을 쓸 수 있어요
+X  Sign out	X  로그아웃
+Signing out also deletes the sign-in kept on this handheld	로그아웃하면 이 기기에 저장된 로그인 정보도 지워져요
+X sign out   B back	X 로그아웃   B 뒤로
+This build has no Client ID yet	이 빌드에는 아직 Client ID가 없어요
+Register an app at dev.twitch.tv/console, and put its	dev.twitch.tv/console에서 앱을 등록하고, 발급받은
+Client ID in home/.config/twinana/client_id.txt	Client ID를 home/.config/twinana/client_id.txt에 넣어 주세요
+B back	B 뒤로
+1. Scan the code above, or open this address	1. 위 코드를 스캔하거나 이 주소를 여세요
+2. Check or enter this code	2. 이 코드를 확인하거나 입력하세요
+Waiting for you	로그인을 기다리는 중
+The code works for {1} more min	이 코드는 {1}분 더 쓸 수 있어요
+Your password is never entered here	여기서는 비밀번호를 절대 묻지 않아요
+Getting a code	코드를 받는 중
+The code has expired	코드가 만료됐어요
+The Client ID is wrong	Client ID가 잘못됐어요
+Not signed in	로그인되어 있지 않아요
+A  Get a new code	A  새 코드 받기
+A new code   B back	A 새 코드   B 뒤로
+Sign in	로그인
+Language	언어
+System ({1})	시스템 ({1})
+Quality	화질
+Stream language	방송 언어
+Chat text size	채팅 글자 크기
+Emotes in chat	채팅 이모티콘
+On	켬
+Picture	화면 표시 방식
+Fill the screen	화면 채우기
+Whole picture	영상 전체 보기
+Colors	테마
+Light	라이트
+Dark	다크
+Say when a favorite goes live	즐겨찾기 채널 방송 시작 알림
+Sleep timer	취침 타이머
+Auto goes up to 480p on the RG DS, 720p30 on the RG DS Plus.	자동은 RG DS에서 최대 480p, RG DS Plus에서 최대 720p30이에요.
+Live	생방송
+Browse	탐색
+Following	팔로잉
+Favorites	즐겨찾기
+Search	검색
+Settings	설정
+Nobody is live in this language	이 언어로 방송 중인 채널이 없어요
+A watch   X favorite   Y language: {1}   L/R tabs   Start refresh	A 시청   X 즐겨찾기   Y 언어: {1}   L/R 탭   Start 새로고침
+Nobody you follow is live	방송 중인 팔로우 채널이 없어요
+Add channels with X in any list	아무 목록에서나 X 버튼으로 채널을 추가하세요
+A watch   X favorite   L/R tabs   Start refresh	A 시청   X 즐겨찾기   L/R 탭   Start 새로고침
+A watch   X remove   L/R tabs   Start refresh	A 시청   X 삭제   L/R 탭   Start 새로고침
+A open   L/R tabs   Start refresh	A 열기   L/R 탭   Start 새로고침
+A watch   X favorite   Y language: {1}   B back	A 시청   X 즐겨찾기   Y 언어: {1}   B 뒤로
+Nothing found	검색 결과가 없어요
+Recently watched	최근 시청한 채널
+The start of a channel's or category's name will do.	채널이나 카테고리 이름의 앞부분만 입력해도 돼요.
+Type a channel's exact id to find it.	채널을 찾으려면 정확한 아이디를 입력하세요.
+A category's name works too: minecraft	카테고리 이름으로도 찾을 수 있어요: minecraft
+Channel or category	채널 또는 카테고리
+Exact channel id, or a category	정확한 채널 아이디 또는 카테고리
+A choose   B back	A 선택   B 뒤로
+A type   B delete   X language   Y first word   Start search   L/R tabs	A 입력   B 삭제   X 언어   Y 첫 단어   Start 검색   L/R 탭
+A type   B to the list   X language   Y shift   Start search   L/R tabs	A 입력   B 목록으로   X 언어   Y Shift   Start 검색   L/R 탭
+A type   B delete   X language   Y shift   Start search   L/R tabs	A 입력   B 삭제   X 언어   Y Shift   Start 검색   L/R 탭
+A watch   X favorite   Y clear this list   B type   L/R tabs	A 시청   X 즐겨찾기   Y 목록 지우기   B 입력   L/R 탭
+A watch   X favorite   B type again   L/R tabs	A 시청   X 즐겨찾기   B 다시 입력   L/R 탭
+Up/Down choose   Left/Right change   L/R tabs   F+Start quit	위/아래 선택   왼쪽/오른쪽 변경   L/R 탭   F+Start 종료
+Waiting for chat	채팅을 기다리는 중
+Connecting to chat	채팅 연결 중
+Newest ▼	최신 채팅 ▼
+L Close	L 닫기
+Sending	보내는 중
+Say something as {1}	{1} 계정으로 메시지 보내기
+Send	보내기
+A Play	A 재생
+A Pause	A 일시정지
+Start Chat	Start 채팅
+B Back	B 뒤로
+may stutter	끊길 수 있음
+[host]	[스트리머]
+[mod]	[매니저]
+(deleted)	(삭제됨)
+{1}m	{1}분
+{1}h {2}m	{1}시간 {2}분
+Twitch's only	Twitch 이모티콘만
+Top brightness	위 화면 밝기
+Bottom brightness	아래 화면 밝기
+F+volume changes both screens at any time.	F+음량 버튼으로 언제든 두 화면을 함께 조절할 수 있어요.
+Menu sounds	메뉴 효과음
+Button guide	버튼 안내
+About and updates	앱 정보와 업데이트
+{1} is out	{1} 나옴
+Restart to update	다시 시작하면 업데이트
+Twinana {1} is out  ·  tap to see	Twinana {1} 버전이 나왔어요  ·  터치해서 보기
+The update is ready: restart in Settings	업데이트 준비 완료: 설정에서 다시 시작하세요
+The update couldn't be downloaded	업데이트를 내려받지 못했어요
+Made by {1}	만든 사람: {1}
+New versions come from where this one was installed	새 버전은 이 앱을 설치한 곳에서 받을 수 있어요
+Looking	확인 중
+This is the newest	최신 버전이에요
+Nothing released yet	아직 공개된 버전이 없어요
+Download {1}	{1} 내려받기
+{1} MB. Settings and favorites stay as they are.	{1}MB예요. 설정과 즐겨찾기는 그대로 남아요.
+Downloading	내려받는 중
+Restart now	지금 다시 시작
+The update is ready, and is installed at the next start.	업데이트가 준비됐어요. 나중에 앱을 다시 켜도 적용돼요.
+Try again	다시 시도
+There isn't enough space on the card	카드에 남은 공간이 부족해요
+The download was damaged. Nothing was changed.	내려받은 파일이 손상됐어요. 바뀐 것은 없어요.
+Look for a new version	새 버전 확인
+Update	업데이트
+Look for updates at the start	시작할 때 업데이트 확인
+Made with	사용한 오픈소스
+Emotes	이모티콘
+The licenses are in {1}	라이선스 위치: {1}
+In the lists	목록에서
+While watching	방송을 보는 동안
+Move	이동
+Watch or open	시청하거나 열기
+Back	뒤로
+Add to the favorites, or remove	즐겨찾기에 추가하거나 삭제
+The streams' language	방송 언어 바꾸기
+The tab before or after	이전 탭, 다음 탭
+Look again, or search	새로고침 또는 검색
+Bottom screen off, any button lights it	아래 화면 끄기, 아무 버튼이나 누르면 켜짐
+Quit	종료
+Pause, or back to the live stream	일시정지하거나 생방송으로 돌아가기
+Back to the lists	목록으로 돌아가기
+Quality and sleep timer	화질과 취침 타이머
+The stream before or after	이전 방송, 다음 방송
+Scroll the chat	채팅 위아래로 넘기기
+Smaller or larger chat text	채팅 글자를 작게 또는 크게
+Fill the screen, or the whole picture	화면 채우기 또는 영상 전체 보기
+Write in chat, signed in	채팅 쓰기 (로그인했을 때)
+Shift	Shift
+del	삭제
+space	스페이스
+🌐 Language	🌐 언어
+Reclaim menu memory	메뉴 메모리 회수
+Takes back memory the home menu has finished with.	홈 메뉴가 다 쓰고 남겨 둔 메모리를 돌려받아요.
+Not used on this handheld or this BananaOS.	이 기기나 이 BananaOS 버전에서는 쓰지 않아요.

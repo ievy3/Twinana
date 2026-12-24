@@ -1,0 +1,22 @@
+Twinana is an unofficial viewer. It is not made by, or affiliated with, Twitch.
+
+Twinana: Copyright (C) 2026 Noctil Patchworks (ievy3). It is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free Software Foundation, either version 3 of the License,
+or (at your option) any later version. It comes WITHOUT ANY WARRANTY, not even that it works or is fit for a purpose.
+The license is in GPL-3.0.txt, the source at https://github.com/ievy3/Twinana, each version under its tag.
+
+What is not Twinana's own keeps its own license. The files named here are beside this one in the app (share/twinana/licenses).
+In the source, GPL-3.0.txt is LICENSE, FFmpeg-build.sh is tools/setup-build.sh, and the device code's license is in third_party.
+
+FFmpeg 7.1.1 (lib/libav*.so, lib/libswresample.so): LGPL 2.1 or later, FFmpeg-LGPL-2.1.txt.
+  Unmodified source: ffmpeg-7.1.1.tar.xz, beside this app's zip in its release (https://github.com/ievy3/Twinana/releases)
+  and at https://ffmpeg.org/releases/ ; how it was configured: FFmpeg-build.sh.
+  The libraries are separate files and may be replaced with another build of the same version.
+menutrim (bin/menutrim, a program of its own): GPL 3.0 or later too, Noctil Patchworks. From Peel 3DS,
+  https://github.com/ievy3/Peel ; its source is src/menutrim.c in Twinana's.
+stb_image (pictures): public domain / MIT, Sean Barrett, https://github.com/nothings/stb
+QR Code generator (the sign-in's code): MIT, Copyright (c) Project Nayuki, QRCODEGEN-LICENSE.txt
+Device code (input, touch, sleep, levels, log): MIT, LICENSE-banana-os-app-dev-guide.txt
+Noto Sans CJK, Noto Sans Thai, Noto Sans Arabic, Noto Color Emoji: SIL Open Font License 1.1, Noto-OFL.txt
+Word lists of the Chinese keyboard (pinyin/*.txt): made from ICU 74's, Unicode, Google and TaBE Project licences, ICU-words.txt
+DejaVu Sans (letters the Noto fonts here lack): Bitstream Vera and Arev licenses, changes in the public domain, DejaVu.txt

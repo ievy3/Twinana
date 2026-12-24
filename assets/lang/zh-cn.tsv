@@ -1,0 +1,213 @@
+# Twinana's text: the English line, a tab, the translation. {1}, {2} and the buttons' names stay (tools/check-lang.py)
+#: language = 简体中文
+#: ten thousands = 万
+All	全部
+Korean	韩语
+Japanese	日语
+English	英语
+Chinese	中文
+Spanish	西班牙语
+French	法语
+German	德语
+Russian	俄语
+Portuguese	葡萄牙语
+Italian	意大利语
+Finnish	芬兰语
+Auto	自动
+Sound only	仅音频
+1 viewer	1 位观众
+{1} viewers	{1} 位观众
+This channel is offline	此频道目前离线
+This stream is restricted here	此直播设有观看限制
+Twitch refused this request	Twitch 拒绝了此请求
+No internet connection	无网络连接
+Couldn't load	加载失败
+The same message was just sent	刚刚已发送过相同的消息
+Slow mode: wait a moment	慢速模式：请稍等片刻
+Too fast: wait a moment	发送过快：请稍等片刻
+Followers only	仅限关注者
+Subscribers only	仅限订阅者
+Emotes only	仅限表情
+Only messages nobody sent yet	仅限没人发过的消息
+Needs a verified phone number	需要已验证的手机号
+Needs a verified account	需要已验证的账号
+You're banned here	你已被此频道封禁
+You're timed out here	你已被此频道暂时禁言
+Held for review	消息等待审核
+Signed out	已退出登录
+Not sent	未发送
+{1} min	{1} 分钟
+Off	关
+Sleep timer: stopping in a minute	睡眠定时器：1 分钟后停止播放
+{1} is live  ·  tap to watch	{1} 正在直播  ·  点按观看
+{1} and {2} more are live  ·  tap to see	{1} 和另外 {2} 个频道正在直播  ·  点按查看
+Added to favorites	已添加到收藏
+Removed from favorites	已从收藏中移除
+Signed in as {1}	已登录：{1}
+Signed out by Twitch: sign in again in Settings	Twitch 登录已失效：请在设置中重新登录
+Sign in (Settings) to chat	请先在设置中登录再聊天
+Chat is read only	聊天仅可查看，无法发言
+Stream language: {1}	直播语言：{1}
+Watch history cleared	观看记录已清除
+Sleep {1}m	{1} 分钟后停止
+Offline	离线
+LIVE	直播
+Twitch on two screens	双屏看 Twitch
+Unofficial, not made by Twitch · v{1}	非官方应用，并非 Twitch 出品 · v{1}
+L close the keyboard, then A: back to the live stream	按 L 关闭键盘，再按 A 回到直播
+A: back to the live stream	按 A 回到直播
+Stopped by the sleep timer	睡眠定时器已停止播放
+Paused	已暂停
+L close the keyboard, then A try again	按 L 关闭键盘，再按 A 重试
+A try again · B back	A 重试 · B 返回
+The stream has ended	直播已结束
+L close the keyboard, then A check again	按 L 关闭键盘，再按 A 重新检查
+A check again · B back	A 重新检查 · B 返回
+Connecting	正在连接
+Buffering	正在缓冲
+Ad	广告
+Too slow, try a lower quality	播放不流畅，请降低画质
+Loading	正在加载
+Tap to try again	点按重试
+Press A or tap to try again	按 A 或点按重试
+Scan this with your phone to sign in	用手机扫码登录
+Check what the app may do on Twitch's page, and allow it	请在 Twitch 页面确认应用权限并授权
+Twitch account	Twitch 账号
+Followed channels, full search and chatting are on	关注的频道、完整搜索和聊天均可使用
+X  Sign out	X  退出登录
+Signing out also deletes the sign-in kept on this handheld	退出登录时，也会删除此掌机上保存的登录信息
+X sign out   B back	X 退出登录   B 返回
+This build has no Client ID yet	此版本尚未设置 Client ID
+Register an app at dev.twitch.tv/console, and put its	请在 dev.twitch.tv/console 注册应用，并将其
+Client ID in home/.config/twinana/client_id.txt	Client ID 写入 home/.config/twinana/client_id.txt
+B back	B 返回
+1. Scan the code above, or open this address	1. 扫描上方屏幕的二维码，或打开此网址
+2. Check or enter this code	2. 核对或输入此代码
+Waiting for you	等待你确认
+The code works for {1} more min	此代码 {1} 分钟内有效
+Your password is never entered here	此处绝不会要求输入你的密码
+Getting a code	正在获取代码
+The code has expired	代码已过期
+The Client ID is wrong	Client ID 有误
+Not signed in	未登录
+A  Get a new code	A  获取新代码
+A new code   B back	A 获取新代码   B 返回
+Sign in	登录
+Language	语言
+System ({1})	跟随系统（{1}）
+Quality	画质
+Stream language	直播语言
+Chat text size	聊天文字大小
+Emotes in chat	显示聊天表情
+On	开
+Picture	画面
+Fill the screen	填满屏幕
+Whole picture	完整画面
+Colors	外观
+Light	浅色
+Dark	深色
+Say when a favorite goes live	收藏频道开播时提醒
+Sleep timer	睡眠定时器
+Auto goes up to 480p on the RG DS, 720p30 on the RG DS Plus.	自动画质：RG DS 最高 480p，RG DS Plus 最高 720p30。
+Live	直播
+Browse	浏览
+Following	关注
+Favorites	收藏
+Search	搜索
+Settings	设置
+Nobody is live in this language	目前没有该语言的直播
+A watch   X favorite   Y language: {1}   L/R tabs   Start refresh	A 观看   X 收藏   Y 语言：{1}   L/R 标签页   Start 刷新
+Nobody you follow is live	关注的频道目前都未开播
+Add channels with X in any list	在任意列表中按 X 即可添加频道
+A watch   X favorite   L/R tabs   Start refresh	A 观看   X 收藏   L/R 标签页   Start 刷新
+A watch   X remove   L/R tabs   Start refresh	A 观看   X 移除   L/R 标签页   Start 刷新
+A open   L/R tabs   Start refresh	A 打开   L/R 标签页   Start 刷新
+A watch   X favorite   Y language: {1}   B back	A 观看   X 收藏   Y 语言：{1}   B 返回
+Nothing found	未找到结果
+Recently watched	最近观看
+The start of a channel's or category's name will do.	只需输入频道或类别名称的开头即可。
+Type a channel's exact id to find it.	输入频道的完整 ID 即可找到。
+A category's name works too: minecraft	也可以输入类别名称：minecraft
+Channel or category	频道或类别
+Exact channel id, or a category	完整频道 ID 或类别
+A choose   B back	A 选择   B 返回
+A type   B delete   X language   Y first word   Start search   L/R tabs	A 输入   B 删除   X 语言   Y 首个候选词   Start 搜索   L/R 标签页
+A type   B to the list   X language   Y shift   Start search   L/R tabs	A 输入   B 前往列表   X 语言   Y Shift   Start 搜索   L/R 标签页
+A type   B delete   X language   Y shift   Start search   L/R tabs	A 输入   B 删除   X 语言   Y Shift   Start 搜索   L/R 标签页
+A watch   X favorite   Y clear this list   B type   L/R tabs	A 观看   X 收藏   Y 清空列表   B 输入   L/R 标签页
+A watch   X favorite   B type again   L/R tabs	A 观看   X 收藏   B 继续输入   L/R 标签页
+Up/Down choose   Left/Right change   L/R tabs   F+Start quit	上/下 选择   左/右 更改   L/R 标签页   F+Start 退出
+Waiting for chat	正在等待聊天消息
+Connecting to chat	正在连接聊天室
+Newest ▼	最新 ▼
+L Close	L 关闭
+Sending	正在发送
+Say something as {1}	以 {1} 的身份发言
+Send	发送
+A Play	A 播放
+A Pause	A 暂停
+Start Chat	Start 聊天
+B Back	B 返回
+may stutter	可能卡顿
+[host]	[主播]
+[mod]	[管理员]
+(deleted)	（已删除）
+{1}m	{1} 分钟
+{1}h {2}m	{1} 小时 {2} 分
+Twitch's only	仅 Twitch 自带
+Top brightness	上屏亮度
+Bottom brightness	下屏亮度
+F+volume changes both screens at any time.	F+音量键可随时同时调节两个屏幕。
+Menu sounds	菜单音效
+Button guide	按键说明
+About and updates	关于与更新
+{1} is out	{1} 已发布
+Restart to update	重启以更新
+Twinana {1} is out  ·  tap to see	Twinana {1} 已发布  ·  点按查看
+The update is ready: restart in Settings	更新已就绪：请在设置中重启
+The update couldn't be downloaded	无法下载更新
+Made by {1}	制作：{1}
+New versions come from where this one was installed	新版本请从本应用的安装来源获取
+Looking	正在检查
+This is the newest	已是最新版本
+Nothing released yet	尚未发布任何版本
+Download {1}	下载 {1}
+{1} MB. Settings and favorites stay as they are.	{1} MB。设置和收藏会保留。
+Downloading	正在下载
+Restart now	立即重启
+The update is ready, and is installed at the next start.	更新已就绪。也可以等下次启动时生效。
+Try again	重试
+There isn't enough space on the card	存储卡空间不足
+The download was damaged. Nothing was changed.	下载的文件已损坏，未做任何更改。
+Look for a new version	检查新版本
+Update	更新
+Look for updates at the start	启动时检查更新
+Made with	使用的开源项目
+Emotes	表情
+The licenses are in {1}	许可证位于 {1}
+In the lists	在列表中
+While watching	观看时
+Move	移动
+Watch or open	观看或打开
+Back	返回
+Add to the favorites, or remove	加入或移出收藏
+The streams' language	切换直播语言
+The tab before or after	上一个或下一个标签页
+Look again, or search	刷新或搜索
+Bottom screen off, any button lights it	关闭下屏，按任意键点亮
+Quit	退出
+Pause, or back to the live stream	暂停，或回到直播
+Back to the lists	返回列表
+Quality and sleep timer	画质和睡眠定时器
+The stream before or after	上一个或下一个直播
+Scroll the chat	滚动聊天
+Smaller or larger chat text	缩小或放大聊天文字
+Fill the screen, or the whole picture	填满屏幕或完整画面
+Write in chat, signed in	发送聊天消息（需登录）
+Shift	Shift
+del	删除
+space	空格
+🌐 Language	🌐 语言
+Reclaim menu memory	回收菜单内存
+Takes back memory the home menu has finished with.	回收主菜单已不再使用的内存。
+Not used on this handheld or this BananaOS.	在此设备或此 BananaOS 版本上不启用。

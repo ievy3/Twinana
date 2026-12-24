@@ -1,0 +1,213 @@
+# Twinana's text: the English line, a tab, the translation. {1}, {2} and the buttons' names stay (tools/check-lang.py)
+#: language = Português do Brasil
+#: decimal = ,
+All	Todos
+Korean	Coreano
+Japanese	Japonês
+English	Inglês
+Chinese	Chinês
+Spanish	Espanhol
+French	Francês
+German	Alemão
+Russian	Russo
+Portuguese	Português
+Italian	Italiano
+Finnish	Finlandês
+Auto	Auto
+Sound only	Somente áudio
+1 viewer	1 espectador
+{1} viewers	{1} espectadores
+This channel is offline	Este canal está offline
+This stream is restricted here	Esta transmissão é restrita aqui
+Twitch refused this request	Solicitação recusada pela Twitch
+No internet connection	Sem conexão com a internet
+Couldn't load	Falha ao carregar
+The same message was just sent	Você acabou de enviar essa mensagem
+Slow mode: wait a moment	Modo lento: espere um momento
+Too fast: wait a moment	Rápido demais: espere um momento
+Followers only	Somente seguidores
+Subscribers only	Somente inscritos
+Emotes only	Somente emotes
+Only messages nobody sent yet	Somente mensagens não repetidas
+Needs a verified phone number	Requer um telefone verificado
+Needs a verified account	Requer uma conta verificada
+You're banned here	Você levou ban neste chat
+You're timed out here	Você levou timeout neste chat
+Held for review	Mensagem em análise
+Signed out	Sessão encerrada
+Not sent	Não enviada
+{1} min	{1} min
+Off	Desligado
+Sleep timer: stopping in a minute	Timer: vai parar em um minuto
+{1} is live  ·  tap to watch	{1} está ao vivo  ·  toque para assistir
+{1} and {2} more are live  ·  tap to see	{1} e mais {2} ao vivo  ·  toque para ver
+Added to favorites	Adicionado aos favoritos
+Removed from favorites	Removido dos favoritos
+Signed in as {1}	Você entrou como {1}
+Signed out by Twitch: sign in again in Settings	Sessão encerrada pela Twitch: entre de novo em Configurações
+Sign in (Settings) to chat	Entre (Configurações) para conversar
+Chat is read only	Chat só para leitura
+Stream language: {1}	Idioma da transmissão: {1}
+Watch history cleared	Histórico apagado
+Sleep {1}m	Timer {1}m
+Offline	Offline
+LIVE	AO VIVO
+Twitch on two screens	Twitch em duas telas
+Unofficial, not made by Twitch · v{1}	Não oficial, sem vínculo com a Twitch · v{1}
+L close the keyboard, then A: back to the live stream	L fecha o teclado, depois A volta à transmissão ao vivo
+A: back to the live stream	A: voltar à transmissão ao vivo
+Stopped by the sleep timer	Interrompido pelo timer
+Paused	Pausado
+L close the keyboard, then A try again	L fecha o teclado, depois A tenta de novo
+A try again · B back	A tentar de novo · B voltar
+The stream has ended	Transmissão encerrada
+L close the keyboard, then A check again	L fecha o teclado, depois A verifica de novo
+A check again · B back	A verificar de novo · B voltar
+Connecting	Conectando
+Buffering	Carregando o vídeo
+Ad	Anúncio
+Too slow, try a lower quality	Muito lento, reduza a qualidade
+Loading	Carregando
+Tap to try again	Toque para tentar de novo
+Press A or tap to try again	Aperte A ou toque para tentar de novo
+Scan this with your phone to sign in	Escaneie com o celular para entrar
+Check what the app may do on Twitch's page, and allow it	Confira as permissões na página da Twitch e autorize o app
+Twitch account	Conta da Twitch
+Followed channels, full search and chatting are on	Canais seguidos, busca completa e chat ativados
+X  Sign out	X  Sair da conta
+Signing out also deletes the sign-in kept on this handheld	Sair da conta também apaga o login salvo neste portátil
+X sign out   B back	X sair da conta   B voltar
+This build has no Client ID yet	Esta versão ainda não tem Client ID
+Register an app at dev.twitch.tv/console, and put its	Registre um app em dev.twitch.tv/console e coloque o
+Client ID in home/.config/twinana/client_id.txt	Client ID dele em home/.config/twinana/client_id.txt
+B back	B voltar
+1. Scan the code above, or open this address	1. Escaneie o código acima ou abra este endereço
+2. Check or enter this code	2. Confira ou digite este código
+Waiting for you	Aguardando confirmação
+The code works for {1} more min	O código vale por mais {1} min
+Your password is never entered here	Sua senha nunca é digitada aqui
+Getting a code	Obtendo um código
+The code has expired	O código expirou
+The Client ID is wrong	O Client ID está incorreto
+Not signed in	Login não realizado
+A  Get a new code	A  Obter um novo código
+A new code   B back	A novo código   B voltar
+Sign in	Entrar
+Language	Idioma
+System ({1})	Sistema ({1})
+Quality	Qualidade
+Stream language	Idioma da transmissão
+Chat text size	Tamanho do texto do chat
+Emotes in chat	Emotes no chat
+On	Ligado
+Picture	Imagem
+Fill the screen	Preencher a tela
+Whole picture	Imagem inteira
+Colors	Tema
+Light	Claro
+Dark	Escuro
+Say when a favorite goes live	Avisar se um favorito entrar ao vivo
+Sleep timer	Timer para dormir
+Auto goes up to 480p on the RG DS, 720p30 on the RG DS Plus.	Auto vai até 480p no RG DS e até 720p30 no RG DS Plus.
+Live	Ao vivo
+Browse	Procurar
+Following	Seguindo
+Favorites	Favoritos
+Search	Buscar
+Settings	Configurações
+Nobody is live in this language	Ninguém está ao vivo neste idioma
+A watch   X favorite   Y language: {1}   L/R tabs   Start refresh	A assistir   X favorito   Y idioma: {1}   L/R abas   Start atualizar
+Nobody you follow is live	Nenhum canal seguido está ao vivo
+Add channels with X in any list	Adicione canais com X em qualquer lista
+A watch   X favorite   L/R tabs   Start refresh	A assistir   X favorito   L/R abas   Start atualizar
+A watch   X remove   L/R tabs   Start refresh	A assistir   X remover   L/R abas   Start atualizar
+A open   L/R tabs   Start refresh	A abrir   L/R abas   Start atualizar
+A watch   X favorite   Y language: {1}   B back	A assistir   X favorito   Y idioma: {1}   B voltar
+Nothing found	Nada encontrado
+Recently watched	Assistidos recentemente
+The start of a channel's or category's name will do.	Basta o início do nome de um canal ou de uma categoria.
+Type a channel's exact id to find it.	Digite o ID exato de um canal para encontrá-lo.
+A category's name works too: minecraft	Também vale uma categoria: minecraft
+Channel or category	Canal ou categoria
+Exact channel id, or a category	ID exato do canal, ou uma categoria
+A choose   B back	A escolher   B voltar
+A type   B delete   X language   Y first word   Start search   L/R tabs	A digitar   B apagar   X idioma   Y primeira palavra   Start buscar   L/R abas
+A type   B to the list   X language   Y shift   Start search   L/R tabs	A digitar   B ir à lista   X idioma   Y shift   Start buscar   L/R abas
+A type   B delete   X language   Y shift   Start search   L/R tabs	A digitar   B apagar   X idioma   Y shift   Start buscar   L/R abas
+A watch   X favorite   Y clear this list   B type   L/R tabs	A assistir   X favorito   Y limpar lista   B digitar   L/R abas
+A watch   X favorite   B type again   L/R tabs	A assistir   X favorito   B voltar a digitar   L/R abas
+Up/Down choose   Left/Right change   L/R tabs   F+Start quit	Cima/Baixo escolher   Esquerda/Direita mudar   L/R abas   F+Start sair
+Waiting for chat	Aguardando o chat
+Connecting to chat	Conectando ao chat
+Newest ▼	Mais recentes ▼
+L Close	L Fechar
+Sending	Enviando
+Say something as {1}	Conversar como {1}
+Send	Enviar
+A Play	A Retomar
+A Pause	A Pausar
+Start Chat	Start Chat
+B Back	B Voltar
+may stutter	pode travar
+[host]	[streamer]
+[mod]	[mod]
+(deleted)	(apagada)
+{1}m	{1}m
+{1}h {2}m	{1}h {2}m
+Twitch's only	Só os da Twitch
+Top brightness	Brilho da tela superior
+Bottom brightness	Brilho da tela inferior
+F+volume changes both screens at any time.	F+volume muda as duas telas a qualquer momento.
+Menu sounds	Sons do menu
+Button guide	Guia dos botões
+About and updates	Sobre o app e atualizações
+{1} is out	{1} disponível
+Restart to update	Reinicie para atualizar
+Twinana {1} is out  ·  tap to see	Twinana {1} disponível  ·  toque para ver
+The update is ready: restart in Settings	Atualização pronta: reinicie nas Configurações
+The update couldn't be downloaded	Não foi possível baixar a atualização
+Made by {1}	Criado por {1}
+New versions come from where this one was installed	Novas versões vêm de onde esta foi instalada
+Looking	Procurando
+This is the newest	Esta é a mais recente
+Nothing released yet	Nada publicado ainda
+Download {1}	Baixar {1}
+{1} MB. Settings and favorites stay as they are.	{1} MB. As configurações e os favoritos são mantidos.
+Downloading	Baixando
+Restart now	Reiniciar agora
+The update is ready, and is installed at the next start.	Atualização pronta. Se não reiniciar agora, será aplicada no próximo início.
+Try again	Tentar de novo
+There isn't enough space on the card	Não há espaço suficiente no cartão
+The download was damaged. Nothing was changed.	O download estava danificado. Nada foi alterado.
+Look for a new version	Procurar nova versão
+Update	Atualização
+Look for updates at the start	Procurar atualizações ao iniciar
+Made with	Feito com
+Emotes	Emotes
+The licenses are in {1}	As licenças estão em {1}
+In the lists	Nas listas
+While watching	Ao assistir
+Move	Mover
+Watch or open	Assistir ou abrir
+Back	Voltar
+Add to the favorites, or remove	Adicionar aos favoritos ou remover
+The streams' language	Idioma das transmissões
+The tab before or after	Aba anterior ou seguinte
+Look again, or search	Atualizar ou buscar
+Bottom screen off, any button lights it	Apaga a tela inferior, qualquer botão acende
+Quit	Sair
+Pause, or back to the live stream	Pausar ou voltar à transmissão ao vivo
+Back to the lists	Voltar às listas
+Quality and sleep timer	Qualidade e timer para dormir
+The stream before or after	Transmissão anterior ou seguinte
+Scroll the chat	Rolar o chat
+Smaller or larger chat text	Texto do chat menor ou maior
+Fill the screen, or the whole picture	Preencher a tela ou imagem inteira
+Write in chat, signed in	Escrever no chat, com login feito
+Shift	Shift
+del	del
+space	espaço
+🌐 Language	🌐 Idioma
+Reclaim menu memory	Recuperar memória do menu
+Takes back memory the home menu has finished with.	Recupera a memória que o menu inicial não usa mais.
+Not used on this handheld or this BananaOS.	Não é usado neste portátil ou neste BananaOS.

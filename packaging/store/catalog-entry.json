@@ -1,0 +1,55 @@
+{
+ "id": "twinana",
+ "name": "Twinana",
+ "tile": "Twinana",
+ "kind": "app",
+ "developer": "Noctil Patchworks (ievy3)",
+ "genre": "Media",
+ "players": "1",
+ "releasedate": "20261224T000000",
+ "accent": "#4c3680",
+ "summary": "Twitch on both screens: the stream on top, channels and live chat below.",
+ "description": "An unofficial Twitch viewer for the RG DS and the RG DS Plus. The top screen plays the stream and previews the channel chosen; the bottom touch screen has popular streams, categories, favorites, search by channel id, and the live chat with emotes (Twitch's, 7TV's, BetterTTV's and FrankerFaceZ's). It is made for both buttons and touch. Watching and reading chat need no account; signing in (with a code on your phone, no password on the handheld) adds the channels you follow, full search and writing in chat, with on-screen keyboards for 18 languages. The app speaks BananaOS's languages and starts in the one the handheld is set to. Light and dark colors, a sleep timer, recently watched channels, and an alert, while the app is open, when a favorite goes live. Both handhelds play 720p smoothly; Auto takes 480p on the RG DS and up to 720p30 on the RG DS Plus. Ads Twitch puts in a stream are played. It is an early version, tried for a few minutes at a time on both handhelds; sound, touch by finger, closing the lid and writing in chat are still to be checked there. On the RG DS Plus it has the home menu give back memory it no longer uses when it starts (BananaOS 0.7.0 to 0.8.1; it can be turned off in Settings). It can also update itself, and the Store then shows that version. Settings, favorites, watch history and the sign-in stay in home/.config/twinana on the card when it is removed: if someone else will have the card, sign out and delete that folder. Needs Wi-Fi. Not affiliated with Twitch. GPL-3.0-or-later; FFmpeg is bundled under the LGPL.",
+ "icon": "apps/twinana/icon.png",
+ "screenshots": [
+  "apps/twinana/screen-top.png",
+  "apps/twinana/screen-bottom.png",
+  "apps/twinana/screen-chat.png"
+ ],
+ "devices": [
+  "rgds",
+  "rgds-plus"
+ ],
+ "requires": {
+  "bananaos": "0.7.0"
+ },
+ "release": {
+  "github": "ievy3/Twinana",
+  "tag_prefix": "v",
+  "asset": "Twinana-{version}-aarch64.zip"
+ },
+ "package": {
+  "root": "Twinana",
+  "dest": "/storage/.config/rocknixds/twinana",
+  "check": "bin/twinana",
+  "executable": [
+   "launch.sh",
+   "run.sh",
+   "put.sh",
+   "bin/twinana",
+   "bin/menutrim"
+  ],
+  "version_file": "VERSION",
+  "version_match": "([0-9]+[.][0-9]+[.][0-9]+)"
+ },
+ "menu": {
+  "system": "twinana",
+  "folder": "/storage/.config/rocknixds/apps/twinana",
+  "entry": "Twinana.sh",
+  "launch": "launch.sh",
+  "ports": false,
+  "media": {
+   "image": "share/twinana/twinana-tile.png"
+  }
+ }
+}

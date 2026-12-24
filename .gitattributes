@@ -1,0 +1,4 @@
+# Git for Windows would turn the line ends into CRLF, and the scripts wouldn't start in WSL or on the handheld
+* text=auto eol=lf
+*.png binary
+*.ttf binary

@@ -1,0 +1,213 @@
+# Twinana's text: the English line, a tab, the translation. {1}, {2} and the buttons' names stay (tools/check-lang.py)
+#: language = Suomi
+#: decimal = ,
+All	Kaikki
+Korean	Korea
+Japanese	Japani
+English	Englanti
+Chinese	Kiina
+Spanish	Espanja
+French	Ranska
+German	Saksa
+Russian	Venäjä
+Portuguese	Portugali
+Italian	Italia
+Finnish	Suomi
+Auto	Auto
+Sound only	Vain ääni
+1 viewer	1 katsoja
+{1} viewers	{1} katsojaa
+This channel is offline	Kanava on offline-tilassa
+This stream is restricted here	Lähetys ei ole katsottavissa täällä
+Twitch refused this request	Twitch hylkäsi pyynnön
+No internet connection	Ei internetyhteyttä
+Couldn't load	Lataus epäonnistui
+The same message was just sent	Lähetit juuri saman viestin
+Slow mode: wait a moment	Hidas tila: odota hetki
+Too fast: wait a moment	Liian nopeasti: odota hetki
+Followers only	Vain seuraajille
+Subscribers only	Vain tilaajille
+Emotes only	Vain hymiöitä
+Only messages nobody sent yet	Vain uniikkeja viestejä
+Needs a verified phone number	Vaatii vahvistetun puhelinnumeron
+Needs a verified account	Vaatii vahvistetun tilin
+You're banned here	Olet täällä estossa
+You're timed out here	Olet täällä jäähyllä
+Held for review	Odottaa tarkistusta
+Signed out	Kirjauduttu ulos
+Not sent	Ei lähetetty
+{1} min	{1} min
+Off	Pois
+Sleep timer: stopping in a minute	Uniajastin: pysäytys minuutin kuluttua
+{1} is live  ·  tap to watch	{1} on livenä  ·  katso napauttamalla
+{1} and {2} more are live  ·  tap to see	{1} (+{2}) on livenä  ·  näytä napauttamalla
+Added to favorites	Lisätty suosikkeihin
+Removed from favorites	Poistettu suosikeista
+Signed in as {1}	Kirjauduttu tilillä {1}
+Signed out by Twitch: sign in again in Settings	Twitch kirjasi sinut ulos: kirjaudu uudelleen asetuksissa
+Sign in (Settings) to chat	Kirjaudu chatataksesi (Asetukset)
+Chat is read only	Chattia voi vain lukea
+Stream language: {1}	Lähetyskieli: {1}
+Watch history cleared	Katseluhistoria tyhjennetty
+Sleep {1}m	Ajastin {1} min
+Offline	Offline
+LIVE	LIVE
+Twitch on two screens	Twitch kahdella näytöllä
+Unofficial, not made by Twitch · v{1}	Epävirallinen, ei Twitchin tekemä · v{1}
+L close the keyboard, then A: back to the live stream	L sulkee näppäimistön, sitten A: takaisin livelähetykseen
+A: back to the live stream	A: takaisin livelähetykseen
+Stopped by the sleep timer	Uniajastin pysäytti toiston
+Paused	Pysäytetty
+L close the keyboard, then A try again	L sulkee näppäimistön, sitten A: yritä uudelleen
+A try again · B back	A yritä uudelleen · B takaisin
+The stream has ended	Lähetys on päättynyt
+L close the keyboard, then A check again	L sulkee näppäimistön, sitten A: tarkista uudelleen
+A check again · B back	A tarkista uudelleen · B takaisin
+Connecting	Yhdistetään
+Buffering	Puskuroidaan
+Ad	Mainos
+Too slow, try a lower quality	Liian hidas, kokeile heikompaa laatua
+Loading	Ladataan
+Tap to try again	Yritä uudelleen: napauta
+Press A or tap to try again	Yritä uudelleen: paina A tai napauta
+Scan this with your phone to sign in	Kirjaudu skannaamalla tämä puhelimella
+Check what the app may do on Twitch's page, and allow it	Tarkista sovelluksen oikeudet Twitchin sivulla ja hyväksy ne
+Twitch account	Twitch-tili
+Followed channels, full search and chatting are on	Seuratut kanavat, täysi haku ja chattaaminen ovat käytössä
+X  Sign out	X  Kirjaudu ulos
+Signing out also deletes the sign-in kept on this handheld	Uloskirjautuminen poistaa kirjautumistiedot myös käsikonsolista
+X sign out   B back	X kirjaudu ulos   B takaisin
+This build has no Client ID yet	Tässä versiossa ei ole vielä Client ID:tä
+Register an app at dev.twitch.tv/console, and put its	Rekisteröi sovellus osoitteessa dev.twitch.tv/console ja lisää sen
+Client ID in home/.config/twinana/client_id.txt	Client ID tiedostoon home/.config/twinana/client_id.txt
+B back	B takaisin
+1. Scan the code above, or open this address	1. Skannaa yllä oleva koodi tai avaa tämä osoite
+2. Check or enter this code	2. Tarkista tai syötä tämä koodi
+Waiting for you	Odotetaan sinua
+The code works for {1} more min	Koodi on voimassa vielä {1} min
+Your password is never entered here	Salasanaasi ei koskaan syötetä tähän
+Getting a code	Haetaan koodia
+The code has expired	Koodi on vanhentunut
+The Client ID is wrong	Client ID on väärä
+Not signed in	Et ole kirjautunut
+A  Get a new code	A  Hae uusi koodi
+A new code   B back	A uusi koodi   B takaisin
+Sign in	Kirjaudu
+Language	Kieli
+System ({1})	Järjestelmä ({1})
+Quality	Laatu
+Stream language	Lähetyskieli
+Chat text size	Chatin tekstikoko
+Emotes in chat	Hymiöt chatissa
+On	Päällä
+Picture	Kuva
+Fill the screen	Täytä näyttö
+Whole picture	Koko kuva
+Colors	Teema
+Light	Vaalea
+Dark	Tumma
+Say when a favorite goes live	Ilmoita, kun suosikki on livenä
+Sleep timer	Uniajastin
+Auto goes up to 480p on the RG DS, 720p30 on the RG DS Plus.	Auto valitsee enintään 480p (RG DS) tai 720p30 (RG DS Plus).
+Live	Livenä
+Browse	Selaa
+Following	Seurannassa
+Favorites	Suosikit
+Search	Haku
+Settings	Asetukset
+Nobody is live in this language	Kukaan ei ole livenä tällä kielellä
+A watch   X favorite   Y language: {1}   L/R tabs   Start refresh	A katso   X suosikki   Y kieli: {1}   L/R välilehdet   Start päivitä
+Nobody you follow is live	Kukaan seuraamistasi ei ole livenä
+Add channels with X in any list	Lisää kanavia mistä tahansa listasta X:llä
+A watch   X favorite   L/R tabs   Start refresh	A katso   X suosikki   L/R välilehdet   Start päivitä
+A watch   X remove   L/R tabs   Start refresh	A katso   X poista   L/R välilehdet   Start päivitä
+A open   L/R tabs   Start refresh	A avaa   L/R välilehdet   Start päivitä
+A watch   X favorite   Y language: {1}   B back	A katso   X suosikki   Y kieli: {1}   B takaisin
+Nothing found	Ei tuloksia
+Recently watched	Viimeksi katsotut
+The start of a channel's or category's name will do.	Kanavan tai kategorian nimen alku riittää.
+Type a channel's exact id to find it.	Löydät kanavan tarkalla käyttäjänimellä.
+A category's name works too: minecraft	Myös kategorian nimi käy: minecraft
+Channel or category	Kanava tai kategoria
+Exact channel id, or a category	Kanavan tarkka käyttäjänimi tai kategoria
+A choose   B back	A valitse   B takaisin
+A type   B delete   X language   Y first word   Start search   L/R tabs	A kirjoita   B pyyhi   X kieli   Y ensimmäinen sana   Start hae   L/R välilehdet
+A type   B to the list   X language   Y shift   Start search   L/R tabs	A kirjoita   B listaan   X kieli   Y vaihto   Start hae   L/R välilehdet
+A type   B delete   X language   Y shift   Start search   L/R tabs	A kirjoita   B pyyhi   X kieli   Y vaihto   Start hae   L/R välilehdet
+A watch   X favorite   Y clear this list   B type   L/R tabs	A katso   X suosikki   Y tyhjennä lista   B näppäimistöön   L/R välilehdet
+A watch   X favorite   B type again   L/R tabs	A katso   X suosikki   B näppäimistöön   L/R välilehdet
+Up/Down choose   Left/Right change   L/R tabs   F+Start quit	Ylös/Alas valitse   Vasen/Oikea muuta   L/R välilehdet   F+Start lopeta
+Waiting for chat	Odotetaan chattia
+Connecting to chat	Yhdistetään chattiin
+Newest ▼	Uusimmat ▼
+L Close	L Sulje
+Sending	Lähetetään
+Say something as {1}	Kirjoita nimellä {1}
+Send	Lähetä
+A Play	A Toista
+A Pause	A Tauko
+Start Chat	Start Chat
+B Back	B Takaisin
+may stutter	voi pätkiä
+[host]	[lähettäjä]
+[mod]	[modi]
+(deleted)	(poistettu)
+{1}m	{1} min
+{1}h {2}m	{1} t {2} min
+Twitch's only	Vain Twitchin
+Top brightness	Ylänäytön kirkkaus
+Bottom brightness	Alanäytön kirkkaus
+F+volume changes both screens at any time.	F+äänenvoimakkuus säätää molempia näyttöjä milloin vain.
+Menu sounds	Valikon äänet
+Button guide	Painikeopas
+About and updates	Tiedot ja päivitykset
+{1} is out	{1} saatavilla
+Restart to update	Päivitä käynnistämällä uudelleen
+Twinana {1} is out  ·  tap to see	Twinana {1} on saatavilla  ·  katso napauttamalla
+The update is ready: restart in Settings	Päivitys on valmis: käynnistä uudelleen asetuksista
+The update couldn't be downloaded	Päivitystä ei voitu ladata
+Made by {1}	Tekijä: {1}
+New versions come from where this one was installed	Uudet versiot saa sieltä, mistä tämä asennettiin
+Looking	Etsitään
+This is the newest	Tämä on uusin
+Nothing released yet	Ei vielä julkaisuja
+Download {1}	Lataa {1}
+{1} MB. Settings and favorites stay as they are.	{1} Mt. Asetukset ja suosikit säilyvät.
+Downloading	Ladataan
+Restart now	Käynnistä uudelleen
+The update is ready, and is installed at the next start.	Päivitys on valmis ja otetaan käyttöön seuraavalla kerralla.
+Try again	Yritä uudelleen
+There isn't enough space on the card	Kortilla ei ole tarpeeksi tilaa
+The download was damaged. Nothing was changed.	Lataus oli vioittunut. Mitään ei muutettu.
+Look for a new version	Etsi uutta versiota
+Update	Päivitys
+Look for updates at the start	Etsi päivityksiä käynnistyksessä
+Made with	Tehty näillä
+Emotes	Hymiöt
+The licenses are in {1}	Lisenssit: {1}
+In the lists	Luetteloissa
+While watching	Katsellessa
+Move	Liiku
+Watch or open	Katso tai avaa
+Back	Takaisin
+Add to the favorites, or remove	Lisää suosikkeihin tai poista
+The streams' language	Lähetysten kieli
+The tab before or after	Edellinen tai seuraava välilehti
+Look again, or search	Päivitä tai hae
+Bottom screen off, any button lights it	Alanäyttö pois, mikä tahansa painike sytyttää sen
+Quit	Lopeta
+Pause, or back to the live stream	Tauko tai takaisin livelähetykseen
+Back to the lists	Takaisin luetteloihin
+Quality and sleep timer	Laatu ja uniajastin
+The stream before or after	Edellinen tai seuraava lähetys
+Scroll the chat	Vieritä chattia
+Smaller or larger chat text	Pienempi tai suurempi chatin teksti
+Fill the screen, or the whole picture	Täytä näyttö tai koko kuva
+Write in chat, signed in	Kirjoita chattiin kirjautuneena
+Shift	Vaihto
+del	Pyyhi
+space	Välilyönti
+🌐 Language	🌐 Kieli
+Reclaim menu memory	Vapauta valikon muistia
+Takes back memory the home menu has finished with.	Vapauttaa muistin, jota päävalikko ei enää käytä.
+Not used on this handheld or this BananaOS.	Ei käytössä tällä laitteella tai tässä BananaOS:ssä.
